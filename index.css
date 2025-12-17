@@ -1,0 +1,44 @@
+*{
+    
+  background-color:aqua
+}
+.ab{
+    color: crimson;
+    text-align: center;
+    font-style: 50pt;
+    background-color: aqua;
+    border-left: blue 12px solid;
+    border-right: blueviolet 12px solid;
+    border-top: darkgoldenrod 12px solid;
+    border-bottom: darkblue 12px solid;
+    border-radius: 50px;
+    text-decoration: dashed line-through burlywood;
+    text-transform: lowercase;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: lighter;
+    font-style: italic;
+    /* letter-spacing: 100px; */
+    word-spacing: 50px;
+    box-shadow: 100px 10px 50px red;
+
+}
+.mm{
+ font-size: 50px;
+ list-style: square;
+ display: inline-flex;
+ /*justify-content: space-around; */
+ gap: 10px;
+ margin-left: 80%;
+
+}
+.mm:hover{
+  background-color: aqua;
+  color: cadetblue ;
+  border-radius: 20px;
+  padding: 5px;
+  box-shadow: 5px 5px 5px rosybrown(29, 3, 226);
+  cursor:crosshair;
+  gap: 50px;
+  margin-bottom: 35px;
+  margin-top: 35px;
+}
